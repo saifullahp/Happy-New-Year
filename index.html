@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPY NEW YEAR</title>
+    <style>
+            * {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+margin: 0;
+display: flex;
+flex-direction: column; /* Stack content vertically */
+min-height: 100vh;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg,gold,gold,white,gold,white,gold,white,white,gold,gold); 
+
+}
+.container{
+z-index: 2;
+background-color: white;
+padding: 100px;
+border-radius: 15px;
+text-align: center;
+
+}
+.container h1{
+   text-decoration: underline gold; 
+   font-family: Castellar, "Times New Roman", serif;
+   font-style: italic ;
+   font-weight: 300;
+   color: black;
+   font-size: 2.8rem;
+   animation: glow 1s infinite;
+}
+
+ @keyframes glow{
+    from{
+    text-shadow: 0 0 10px #d10000;
+    }
+    to{
+    text-shadow: 0 0 25px rgb(230, 59, 8),0 0 50px rgb(216, 216, 211);
+    }}
+.container p{
+    font-size: 1.1rem;
+}
+   .container button{
+    padding: 12px 25px;
+    border: 1px black solid;
+    border-radius: 15px;
+    background: #ffcc00;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+   .container button:hover{
+    background:white;
+    color: black;
+    transform: scale(1.1);
+    }
+    
+ 
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h1 id="output">GOOD BYE 2025</h1>
+    <p>CLICK THIS BUTTON</p>
+    <button type="button" onclick="askName()">Click me</button>
+    </div>
+
+<script>
+function askName(){
+    //ask user name//
+    let name = prompt("please enter your name");
+    if (name){
+        document.getElementById("output").innerText ="HAPPY NEW YEAR\n" +  name }
+    
+}
+
+</script>
+<body>
+
+  </script>
+</body> 
+</html>
